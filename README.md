@@ -63,3 +63,8 @@ con permiso de **Lector**. No uses «Cualquier persona con el enlace»: anularí
 ### Cambiar horario, correo o Instagram
 
 Busca el texto en las 14 páginas (por ejemplo, `10:00` o `saltokacg@gmail.com`) y cámbialo en todas.
+
+## Pendientes
+
+- Puntuaciones de Oihan Ruiz en el Mundial por Edades de Nanjing (noviembre de 2026, 12.º): consultarlas en la web
+  de la Real Federación Española de Gimnasia y añadirlas a `competiciones.html` y `eu/competiciones.html`.
