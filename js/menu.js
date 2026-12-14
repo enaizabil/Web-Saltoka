@@ -1,6 +1,15 @@
 // Menú desplegable en móvil. Sin JavaScript el menú queda siempre visible.
 document.documentElement.classList.add('js');
 
+// Avisos temporales: se ocultan solos desde la fecha de data-hasta (AAAA-MM-DD, hora local del visitante).
+document.addEventListener('DOMContentLoaded', function () {
+  var hoy = new Date();
+  document.querySelectorAll('[data-hasta]').forEach(function (aviso) {
+    var f = aviso.getAttribute('data-hasta').split('-');
+    if (hoy >= new Date(+f[0], +f[1] - 1, +f[2])) aviso.hidden = true;
+  });
+});
+
 document.addEventListener('DOMContentLoaded', function () {
   var boton = document.querySelector('.nav-toggle');
   var menu = document.getElementById('menu');

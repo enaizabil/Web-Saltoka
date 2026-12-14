@@ -15,7 +15,7 @@ Castellano en la raíz y euskera en `eu/`, con las mismas páginas y nombres de 
 | `contacto.html` / `eu/contacto.html` | Contacto, aviso legal y privacidad |
 | `cuota-2027.html` / `eu/cuota-2027.html` | Aviso de la junta: cuota de 2027, reconocimiento médico y licencia (no está en el menú) |
 | `css/estilos.css` | Estilos comunes (colores en `:root`, modo oscuro automático) |
-| `js/menu.js` | Menú desplegable en móvil |
+| `js/menu.js` | Menú desplegable en móvil, vídeos que se cargan al pulsar y avisos con fecha de caducidad (`data-hasta`) |
 | `img/` | Logo, iconos y fotos (`img/fotos/`, cada foto en tamaño normal y `-sm`) |
 
 Cabecera y pie se repiten en cada página: si cambias un enlace del menú o del pie, cámbialo en las 14 páginas.
@@ -44,10 +44,12 @@ Los estatutos (art. 21) obligan a publicar la convocatoria en la web oficial **c
 La página `cuota-2027.html` (y `eu/cuota-2027.html`) no está en el menú. Se enlaza desde una franja en la portada
 y desde «Cómo apuntarte» en `entrena.html`.
 
-1. A partir del **18 de enero de 2027**, quita la franja de la portada: el bloque marcado con el comentario
+1. La franja de la portada se oculta sola desde el **18 de enero de 2027**: lo indica el atributo
+   `data-hasta="2027-01-18"`, que lee `js/menu.js`. Cuando quieras, borra el bloque marcado con el comentario
    `AVISO CUOTA 2027` en `index.html` y en `eu/index.html`.
 2. La página puede quedarse como archivo. Si la retiras, borra también el enlace de `entrena.html` y `eu/entrena.html`.
 3. Para un aviso nuevo, copia `cuota-2027.html` y `eu/cuota-2027.html` con otro nombre y cambia el contenido de `<main>`.
+   Para una franja que caduque sola, usa `<aside class="banner" data-hasta="AAAA-MM-DD">`.
 
 ### Dar acceso a la carpeta de socios
 
